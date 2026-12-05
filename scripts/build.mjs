@@ -15,6 +15,7 @@ const badge = (status) => (status === 'open' ? '![open](https://img.shields.io/b
 const installLines = (plugin) => {
   if (plugin.status !== 'open') return [`Доступ: ${plugin.access ?? 'по запросу'}.`]
   const lines = []
+  if (plugin.npm) lines.push(`dsh plugin add ${plugin.npm}`)
   if (plugin.install) lines.push(`dsh plugin add ${plugin.install}`)
   if (plugin.tarball) lines.push(`dsh plugin add ${plugin.tarball}`)
   return lines

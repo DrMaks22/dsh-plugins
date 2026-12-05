@@ -8,7 +8,7 @@ Plugins for DeepSeek Harness: open ones ship source and a one-line install, clos
 
 | Плагин | Статус | Что делает | Установка |
 |---|---|---|---|
-| [Диктовка tinyasr](https://github.com/DrMaks22/dsh-tinyasr) | открыт | Офлайн-диктовка на русском и английском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. Другие языки СНГ — в планах. | `dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git`<br>`dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr.tgz` |
+| [Диктовка tinyasr](https://github.com/DrMaks22/dsh-tinyasr) | открыт | Офлайн-диктовка на русском и английском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. Другие языки СНГ — в планах. | `dsh plugin add dsh-tinyasr`<br>`dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git`<br>`dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr.tgz` |
 
 ### Диктовка tinyasr (tinyasr dictation)
 
@@ -17,6 +17,7 @@ Plugins for DeepSeek Harness: open ones ship source and a one-line install, clos
 Офлайн-диктовка на русском и английском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. Другие языки СНГ — в планах.
 
 ```sh
+dsh plugin add dsh-tinyasr
 dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git
 dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr.tgz
 ```
