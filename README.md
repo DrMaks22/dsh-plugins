@@ -8,17 +8,17 @@ Plugins for DeepSeek Harness: open ones ship source and a one-line install, clos
 
 | Плагин | Статус | Что делает | Установка |
 |---|---|---|---|
-| [Диктовка tinyasr](https://github.com/DrMaks22/dsh-tinyasr) | открыт | Офлайн-диктовка на русском, английском и украинском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. | `dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git`<br>`dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr-1.2.0.tgz` |
+| [Диктовка tinyasr](https://github.com/DrMaks22/dsh-tinyasr) | открыт | Офлайн-диктовка на русском и английском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. Другие языки СНГ — в планах. | `dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git`<br>`dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr.tgz` |
 
 ### Диктовка tinyasr (tinyasr dictation)
 
 ![open](https://img.shields.io/badge/status-open-brightgreen) · категория `voice` · GPL-3.0-or-later
 
-Офлайн-диктовка на русском, английском и украинском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью.
+Офлайн-диктовка на русском и английском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. Другие языки СНГ — в планах.
 
 ```sh
 dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git
-dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr-1.2.0.tgz
+dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr.tgz
 ```
 
 Индекс для Discover: <https://drmaks22.github.io/dsh-tinyasr/index.json>
