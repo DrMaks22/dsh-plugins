@@ -1,0 +1,30 @@
+{
+  "owner": "DrMaks22",
+  "title": {
+    "ru": "Мастерская плагинов DrMaks22",
+    "en": "DrMaks22's plugin workshop"
+  },
+  "subtitle": {
+    "ru": "Плагины для DeepSeek Harness: открытые — с исходным кодом и установкой одной командой, закрытые — по запросу.",
+    "en": "Plugins for DeepSeek Harness: open ones ship source and a one-line install, closed ones are available on request."
+  },
+  "plugins": [
+    {
+      "id": "dsh-tinyasr",
+      "status": "open",
+      "title": { "ru": "Диктовка tinyasr", "en": "tinyasr dictation" },
+      "description": {
+        "ru": "Офлайн-диктовка на русском, английском и украинском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью.",
+        "en": "Offline Russian, English and Ukrainian dictation in the DSH composer: local tinyasr, a settings card, a glossary and an optional model cleanup pass."
+      },
+      "category": "voice",
+      "platforms": ["macOS arm64"],
+      "license": "GPL-3.0-or-later",
+      "repo": "https://github.com/DrMaks22/dsh-tinyasr",
+      "index": "https://drmaks22.github.io/dsh-tinyasr/index.json",
+      "install": "git+https://github.com/DrMaks22/dsh-tinyasr.git",
+      "tarball": "https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr-1.2.0.tgz",
+      "tags": ["офлайн", "ru/en/uk", "голосовой ввод"]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Мастерская плагинов DrMaks22</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1c1c1e; --muted:#6b6b70; --bg:#f6f6f8; --card:#fff; --line:#e3e3e8; --accent:#2f6fed; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#f2f2f5; --muted:#a0a0a8; --bg:#151517; --card:#1d1d20; --line:#2c2c31; --accent:#79a6ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 20px; background:var(--bg); color:var(--fg); font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:880px; margin:0 auto; }
+  h1 { font-size:32px; margin:0 0 8px; letter-spacing:-0.02em; }
+  .sub { color:var(--muted); margin:0 0 6px; }
+  .sub.en { font-size:14px; }
+  .grid { display:grid; gap:16px; margin-top:32px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px; }
+  .card header { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  h3 { margin:0; font-size:19px; }
+  h3 span { display:block; font-size:12px; font-weight:500; color:var(--muted); }
+  .badge { font-size:12px; padding:2px 9px; border-radius:999px; border:1px solid var(--line); color:var(--muted); white-space:nowrap; }
+  .card.open .badge { color:#177245; border-color:#17724533; background:#17724512; }
+  p { margin:12px 0 0; }
+  .meta { font-size:13px; color:var(--muted); }
+  pre { margin:12px 0 0; padding:10px 12px; background:var(--bg); border:1px solid var(--line); border-radius:9px; overflow-x:auto; }
+  code { font:13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  a { color:var(--accent); }
+  .note { color:var(--muted); font-size:14px; }
+  footer { margin-top:36px; color:var(--muted); font-size:13px; }
+</style>
+<main>
+  <h1>Мастерская плагинов DrMaks22</h1>
+  <p class="sub">Плагины для DeepSeek Harness: открытые — с исходным кодом и установкой одной командой, закрытые — по запросу.</p>
+  <p class="sub en">Plugins for DeepSeek Harness: open ones ship source and a one-line install, closed ones are available on request.</p>
+  <section class="grid"><article class="card open">
+  <header><h3>Диктовка tinyasr<span>tinyasr dictation</span></h3><span class="badge">открыт</span></header>
+  <p>Офлайн-диктовка на русском, английском и украинском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью.</p>
+  <p class="meta">voice · GPL-3.0-or-later · macOS arm64</p>
+  <pre><code>dsh plugin add git+https://github.com/DrMaks22/dsh-tinyasr.git</code></pre><pre><code>dsh plugin add https://github.com/DrMaks22/dsh-tinyasr/releases/latest/download/dsh-tinyasr-1.2.0.tgz</code></pre>
+  <p><a href="https://github.com/DrMaks22/dsh-tinyasr">Репозиторий и документация</a> · <a href="https://drmaks22.github.io/dsh-tinyasr/index.json">индекс DSH</a></p>
+</article></section>
+  <footer>Открытые плагины устанавливаются из GitHub или npm; закрытые — по запросу. Данные этой страницы генерируются из <code>plugins.json</code>.</footer>
+</main>
+</html>
