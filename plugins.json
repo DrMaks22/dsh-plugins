@@ -1,8 +1,8 @@
 {
   "owner": "DrMaks22",
   "title": {
-    "ru": "Мастерская плагинов DrMaks22",
-    "en": "DrMaks22's plugin workshop"
+    "ru": "Плагины Dr LMA",
+    "en": "Dr LMA plugins"
   },
   "subtitle": {
     "ru": "Плагины для DeepSeek Harness: открытые — с исходным кодом и установкой одной командой, закрытые — по запросу.",
@@ -17,8 +17,8 @@
         "en": "tinyasr dictation"
       },
       "description": {
-        "ru": "Офлайн-диктовка на русском и английском прямо в поле ввода DSH: локальный tinyasr, карточка настроек, глоссарий и необязательная правка текста моделью. Другие языки СНГ — в планах.",
-        "en": "Offline Russian and English dictation in the DSH composer: local tinyasr, a settings card, a glossary and an optional model cleanup pass. Other CIS languages are planned."
+        "ru": "Офлайн-диктовка на русском и английском для DSH. В версии 1.12.0 переход в другой чат или настройки сохраняет текст в исходном черновике, без отправки. Нужен DSH 0.3.0-rc.2 или совместимый выпуск 0.3.x.",
+        "en": "Offline Russian and English dictation for DSH. Version 1.12.0 keeps the transcript in the original draft when you switch chats or open settings, without sending it. Requires DSH 0.3.0-rc.2 or a compatible 0.3.x release."
       },
       "category": "voice",
       "platforms": [
